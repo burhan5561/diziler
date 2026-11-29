@@ -1,6 +1,6 @@
 {
- "tarih": "2026-11-28",
- "guncellendi": "2026-11-28 23:39",
+ "tarih": "2026-11-29",
+ "guncellendi": "2026-11-29 16:09",
  "kanallar": [
   {
    "id": "kanald",
@@ -70,21 +70,27 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 10
-    },
-    {
-     "saat": "13:00",
-     "baslik": "Var Mısın Yok Musun",
+     "baslik": "Nihat Hatipoğlu ile Kur'an ve Sünnet",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "16:00",
+     "saat": "11:20",
+     "baslik": "Dizi TV",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "12:10",
      "baslik": "Altı Üstü İstanbul",
      "durum": "tekrar",
      "bolum": 22
+    },
+    {
+     "saat": "15:30",
+     "baslik": "Güneşin Doğduğu Yer",
+     "durum": "canli",
+     "bolum": 10
     },
     {
      "saat": "19:00",
@@ -96,13 +102,13 @@
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
      "durum": "yeni",
-     "bolum": 1261
+     "bolum": 1262
     },
     {
      "saat": "23:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
-     "bolum": 10
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 22
     },
     {
      "saat": "02:20",
@@ -133,8 +139,14 @@
     },
     {
      "saat": "11:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
+     "baslik": "Kadın",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "12:00",
+     "baslik": "Yaşam",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -145,7 +157,7 @@
     },
     {
      "saat": "15:30",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -157,19 +169,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:30",
+     "saat": "23:00",
      "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "01:30",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Müzik",
      "durum": "tekrar",
      "bolum": null
     },
@@ -363,12 +381,6 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
-     "baslik": "08.00",
-     "durum": null,
-     "bolum": null
-    },
-    {
      "saat": "08:00",
      "baslik": "08.30",
      "durum": null,
@@ -407,24 +419,30 @@
     {
      "saat": "00:15",
      "baslik": "01.30",
-     "durum": null,
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "01:30",
-     "baslik": "03.30",
+     "baslik": "02.30",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "02:30",
+     "baslik": "04.00",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "03:30",
-     "baslik": "05.30",
+     "saat": "04:00",
+     "baslik": "05.00",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:30",
-     "baslik": "06.30",
+     "saat": "05:00",
+     "baslik": "08.00",
      "durum": null,
      "bolum": null
     }
