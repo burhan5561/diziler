@@ -1,6 +1,6 @@
 {
  "tarih": "2026-11-30",
- "guncellendi": "2026-11-30 00:01",
+ "guncellendi": "2026-11-30 18:07",
  "kanallar": [
   {
    "id": "kanald",
@@ -89,7 +89,7 @@
     {
      "saat": "16:00",
      "baslik": "Esra Erol'da",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -101,7 +101,7 @@
     {
      "saat": "20:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "yeni",
+     "durum": "tahmin",
      "bolum": 23
     },
     {
@@ -128,9 +128,88 @@
    "id": "star",
    "ad": "Star TV",
    "kaynak": "https://www.startv.com.tr/yayin-akisi",
-   "ok": false,
-   "hata": "Sayfada yayın akışı bulunamadı",
-   "program": []
+   "ok": true,
+   "hata": null,
+   "program": [
+    {
+     "saat": "07:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "08:15",
+     "baslik": "Güncel",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "08:30",
+     "baslik": "Güncel",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "10:15",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "13:45",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:00",
+     "baslik": "Yayında",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "19:00",
+     "baslik": "Haber",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "23:00",
+     "baslik": "Yerli Film",
+     "durum": "tahmin",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "02:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    }
+   ]
   },
   {
    "id": "now",
@@ -159,14 +238,14 @@
     },
     {
      "saat": "12:45",
-     "baslik": "Gelinler Sofrada",
-     "durum": "yeni",
+     "baslik": "Yasak Elma",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "15:00",
-     "baslik": "Ömür Usta",
-     "durum": "yeni",
+     "saat": "15:15",
+     "baslik": "Anne Yarısı",
+     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -184,31 +263,25 @@
     {
      "saat": "20:00",
      "baslik": "Anne Yarısı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "23:15",
-     "baslik": "Ömür Usta",
      "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "02:00",
+     "saat": "23:30",
+     "baslik": "Ömür Usta",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "02:15",
      "baslik": "Şevkat Yerimdar",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "04:15",
-     "baslik": "Yasak Elma",
+     "saat": "03:45",
+     "baslik": "Şahane Hayatım",
      "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:45",
-     "baslik": "Karagül",
-     "durum": "canli",
      "bolum": null
     }
    ]
@@ -245,7 +318,7 @@
      "bolum": null
     },
     {
-     "saat": "14:05",
+     "saat": "13:50",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -270,25 +343,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Maç Önü",
+     "baslik": "King Kong | Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "20:45",
-     "baslik": "Galatasaray - Aston Villa | UEFA Şampiyonlar Ligi Grup Maçları",
+     "saat": "23:30",
+     "baslik": "Taşacak Bu Deniz",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "23:00",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "saat": "02:25",
+     "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "01:40",
-     "baslik": "Gönül Dağı",
+     "saat": "03:15",
+     "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
     },
@@ -314,33 +387,39 @@
    "hata": null,
    "program": [
     {
-     "saat": "08:00",
+     "saat": "07:15",
      "baslik": "08.30",
-     "durum": null,
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "08:30",
-     "baslik": "10.00",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "10:00",
-     "baslik": "15.30",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "15:30",
-     "baslik": "16.30",
+     "baslik": "09.00",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "16:30",
+     "saat": "09:00",
+     "baslik": "12.45",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "12:45",
+     "baslik": "16.00",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "16:00",
      "baslik": "20.00",
-     "durum": null,
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "18:45",
+     "baslik": "19.45",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -351,19 +430,7 @@
     },
     {
      "saat": "00:15",
-     "baslik": "01.30",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
-     "baslik": "02.30",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "02:30",
-     "baslik": "04.00",
+     "baslik": "01.00",
      "durum": null,
      "bolum": null
     },
@@ -375,7 +442,7 @@
     },
     {
      "saat": "05:00",
-     "baslik": "08.00",
+     "baslik": "07.15",
      "durum": null,
      "bolum": null
     }
