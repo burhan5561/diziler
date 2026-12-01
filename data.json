@@ -1,6 +1,6 @@
 {
- "tarih": "2026-11-30",
- "guncellendi": "2026-11-30 18:07",
+ "tarih": "2026-12-01",
+ "guncellendi": "2026-12-01 06:20",
  "kanallar": [
   {
    "id": "kanald",
@@ -70,7 +70,7 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Müge Anlı İle Tatlı Sert",
+     "baslik": "Müge Anlı ile Tatlı Sert",
      "durum": null,
      "bolum": null
     },
@@ -84,12 +84,12 @@
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
      "durum": "tekrar",
-     "bolum": 22
+     "bolum": 23
     },
     {
      "saat": "16:00",
      "baslik": "Esra Erol'da",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -100,25 +100,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Var Mısın Yok Musun",
      "durum": "tahmin",
-     "bolum": 23
-    },
-    {
-     "saat": "00:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 10
-    },
-    {
-     "saat": "03:00",
-     "baslik": "Bir Gece Masalı",
-     "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:30",
-     "baslik": "Hercai",
+     "saat": "23:20",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 23
+    },
+    {
+     "saat": "02:20",
+     "baslik": "Var Mısın Yok Musun",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:00",
+     "baslik": "Bir Gece Masalı",
      "durum": null,
      "bolum": null
     }
@@ -163,7 +163,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Yayında",
+     "baslik": "Güncel",
      "durum": "canli",
      "bolum": null
     },
@@ -176,35 +176,23 @@
     {
      "saat": "20:00",
      "baslik": "Yerli Dizi",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "00:15",
+     "baslik": "Yerli Dizi Tekrarı / Sinema",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "23:00",
-     "baslik": "Yerli Film",
-     "durum": "tahmin",
-     "bolum": null
-    },
-    {
-     "saat": "00:30",
-     "baslik": "Yerli Film",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "02:00",
+     "saat": "03:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:30",
+     "saat": "05:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -343,19 +331,19 @@
     },
     {
      "saat": "20:00",
-     "baslik": "King Kong | Yabancı Sinema",
+     "baslik": "Yüzüklerin Efendisi: Kralın Dönüşü | Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "23:30",
+     "saat": "00:15",
+     "baslik": "Dj Ahmet | Yabancı Sinema",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:50",
      "baslik": "Taşacak Bu Deniz",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "02:25",
-     "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
