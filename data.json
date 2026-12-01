@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-01",
- "guncellendi": "2026-12-01 06:20",
+ "tarih": "2026-12-02",
+ "guncellendi": "2026-12-02 01:25",
  "kanallar": [
   {
    "id": "kanald",
@@ -82,9 +82,9 @@
     },
     {
      "saat": "14:00",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 23
+     "bolum": null
     },
     {
      "saat": "16:00",
@@ -106,9 +106,9 @@
     },
     {
      "saat": "23:20",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 23
+     "bolum": 10
     },
     {
      "saat": "02:20",
@@ -175,12 +175,18 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
-     "durum": "yeni",
+     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "22:30",
+     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
      "baslik": "Yerli Dizi Tekrarı / Sinema",
      "durum": "tekrar",
      "bolum": null
@@ -306,49 +312,49 @@
      "bolum": null
     },
     {
-     "saat": "13:50",
+     "saat": "14:15",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "17:30",
+     "saat": "17:40",
      "baslik": "Lingo Türkiye",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "19:00",
+     "saat": "19:10",
      "baslik": "Ana Haber",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "19:55",
+     "saat": "20:05",
      "baslik": "İddiaların Aksine",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "20:00",
-     "baslik": "Yüzüklerin Efendisi: Kralın Dönüşü | Yabancı Sinema",
+     "saat": "20:10",
+     "baslik": "King Kong | Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Dj Ahmet | Yabancı Sinema",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "01:50",
+     "saat": "23:25",
      "baslik": "Taşacak Bu Deniz",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:15",
+     "saat": "02:20",
+     "baslik": "Seksenler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:10",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -375,63 +381,75 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:30",
+     "baslik": "Tuzak",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "07:15",
-     "baslik": "08.30",
+     "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "08:30",
-     "baslik": "09.00",
-     "durum": null,
+     "baslik": "Oynat Bakalım",
+     "durum": "tekrar",
      "bolum": null
     },
     {
      "saat": "09:00",
-     "baslik": "12.45",
-     "durum": "canli",
+     "baslik": "Gel Konuşalım / Canlı",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "12:45",
-     "baslik": "16.00",
-     "durum": null,
+     "baslik": "Temizlik Benim İşim / Yeni Bölüm",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "16:00",
-     "baslik": "20.00",
+     "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "18:45",
-     "baslik": "19.45",
+     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "20:00",
-     "baslik": "00.15",
+     "baslik": "MasterChef Türkiye / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "00:15",
-     "baslik": "01.00",
+     "baslik": "Temizlik Benim İşim",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "01:30",
+     "baslik": "Zuhal Topal’la Yemekteyiz",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "05.00",
+     "saat": "03:30",
+     "baslik": "Gel Konuşalım",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:00",
-     "baslik": "07.15",
-     "durum": null,
+     "saat": "04:30",
+     "baslik": "Oynat Bakalım",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
