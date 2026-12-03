@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-03",
- "guncellendi": "2026-12-03 06:36",
+ "guncellendi": "2026-12-03 18:23",
  "kanallar": [
   {
    "id": "kanald",
@@ -89,7 +89,7 @@
     {
      "saat": "16:00",
      "baslik": "Esra Erol'da",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -101,7 +101,7 @@
     {
      "saat": "20:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "yeni",
+     "durum": "tahmin",
      "bolum": 11
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Güncel",
+     "baslik": "Yayında",
      "durum": "canli",
      "bolum": null
     },
@@ -282,39 +282,45 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
+     "saat": "06:55",
+     "baslik": "Yedi Güzel Adam",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "08:45",
+     "baslik": "Kod Adı Kırlangıç",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "10:00",
+     "baslik": "Hayallerinin Peşinde",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "11:25",
+     "baslik": "Kampüsün Gizli Sakinleri",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "12:25",
+     "baslik": "Taşacak Bu Deniz",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:10",
+     "baslik": "Mehmed: Fetihler Sultanı",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "17:50",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "07:30",
-     "baslik": "Kalk Gidelim",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "10:30",
-     "baslik": "Alişan İle Hayata Gülümse",
      "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "13:15",
-     "baslik": "Seksenler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "13:40",
-     "baslik": "Masumlar Apartmanı",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "17:30",
-     "baslik": "Lingo Türkiye",
-     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -324,44 +330,50 @@
      "bolum": null
     },
     {
-     "saat": "19:55",
-     "baslik": "İddiaların Aksine",
-     "durum": null,
-     "bolum": null
-    },
-    {
      "saat": "20:00",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "baslik": "Gönül Dağı",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "00:15",
-     "baslik": "Teşkilat",
+     "baslik": "Pelin Çift İle Gündem Ötesi",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:30",
+     "baslik": "Pelin Çift İle Gündem Ötesi Artı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:45",
+     "baslik": "Gabbeh | Yabancı Sinema",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "02:55",
+     "baslik": "Hayallerinin Peşinde",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:00",
-     "baslik": "Lingo Türkiye",
+     "saat": "03:40",
+     "baslik": "Taşacak Bu Deniz",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:05",
-     "baslik": "Masumlar Apartmanı",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:43",
+     "saat": "05:48",
      "baslik": "İstiklal Marşı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:45",
-     "baslik": "Hayallerinin Peşinde",
+     "saat": "05:50",
+     "baslik": "Lingo Türkiye",
      "durum": "tekrar",
      "bolum": null
     }
@@ -443,7 +455,7 @@
     {
      "saat": "04:30",
      "baslik": "Oynat Bakalım",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
