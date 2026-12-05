@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-05",
- "guncellendi": "2026-12-05 16:09",
+ "guncellendi": "2026-12-05 23:59",
  "kanallar": [
   {
    "id": "kanald",
@@ -12,6 +12,12 @@
     {
      "saat": "20:00",
      "baslik": "Susuz Yaz",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "Karakuyu",
      "durum": null,
      "bolum": null
     },
@@ -83,7 +89,7 @@
     {
      "saat": "16:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": 11
     },
     {
@@ -95,7 +101,7 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "tahmin",
+     "durum": "canli",
      "bolum": 1263
     },
     {
@@ -145,7 +151,7 @@
     },
     {
      "saat": "15:30",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -157,7 +163,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "yeni",
      "bolum": null
     },
