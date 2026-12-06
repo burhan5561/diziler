@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-05",
- "guncellendi": "2026-12-05 23:59",
+ "tarih": "2026-12-06",
+ "guncellendi": "2026-12-06 16:09",
  "kanallar": [
   {
    "id": "kanald",
@@ -76,21 +76,27 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Var Mısın Yok Musun",
+     "baslik": "Nihat Hatipoğlu ile Kur'an ve Sünnet",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "13:00",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
-     "bolum": 23
+     "saat": "11:20",
+     "baslik": "Dizi TV",
+     "durum": null,
+     "bolum": null
     },
     {
-     "saat": "16:00",
+     "saat": "12:10",
      "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
      "bolum": 11
+    },
+    {
+     "saat": "15:30",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "canli",
+     "bolum": 23
     },
     {
      "saat": "19:00",
@@ -101,14 +107,14 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "canli",
-     "bolum": 1263
+     "durum": "yeni",
+     "bolum": 1264
     },
     {
      "saat": "23:20",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 23
+     "bolum": 11
     },
     {
      "saat": "02:20",
@@ -138,9 +144,15 @@
      "bolum": null
     },
     {
-     "saat": "11:15",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
+     "saat": "11:00",
+     "baslik": "Kadın",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "12:00",
+     "baslik": "Yaşam",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -151,7 +163,7 @@
     },
     {
      "saat": "15:30",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -163,30 +175,36 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "yeni",
+     "baslik": "Yabancı Film",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "21:45",
+     "baslik": "Yabancı Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "23:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:45",
+     "saat": "01:30",
      "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Müzik",
      "durum": "tekrar",
      "bolum": null
     },
     {
      "saat": "05:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:45",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -369,15 +387,9 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
-     "baslik": "Tuzak",
-     "durum": null,
-     "bolum": null
-    },
-    {
      "saat": "08:00",
      "baslik": "Oynat Bakalım",
-     "durum": "tekrar",
+     "durum": null,
      "bolum": null
     },
     {
@@ -395,7 +407,7 @@
     {
      "saat": "15:30",
      "baslik": "Gupi / Çizgi Film",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -418,26 +430,32 @@
     },
     {
      "saat": "00:15",
-     "baslik": "Temizlik Benim İşim",
-     "durum": null,
+     "baslik": "%100 Futbol / Yeni Bölüm",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "01:30",
-     "baslik": "Zuhal Topal‘la Yemekteyiz",
+     "baslik": "Caner Taslaman İle Aklımdaki Sorular / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "02:30",
+     "baslik": "Gazete Magazin",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "03:30",
-     "baslik": "Gel Konuşalım",
+     "saat": "04:00",
+     "baslik": "Gençlik Rüzgarı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:30",
-     "baslik": "Oynat Bakalım",
-     "durum": "tekrar",
+     "saat": "05:00",
+     "baslik": "Dizi",
+     "durum": null,
      "bolum": null
     }
    ]
