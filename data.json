@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-06",
- "guncellendi": "2026-12-06 16:09",
+ "guncellendi": "2026-12-06 23:59",
  "kanallar": [
   {
    "id": "kanald",
@@ -95,7 +95,7 @@
     {
      "saat": "15:30",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": 23
     },
     {
@@ -107,13 +107,13 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "yeni",
+     "durum": "tahmin",
      "bolum": 1264
     },
     {
      "saat": "23:20",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": 11
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "saat": "15:30",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -187,7 +187,7 @@
     },
     {
      "saat": "23:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -407,7 +407,7 @@
     {
      "saat": "15:30",
      "baslik": "Gupi / Çizgi Film",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
