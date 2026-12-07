@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-06",
- "guncellendi": "2026-12-06 23:59",
+ "tarih": "2026-12-07",
+ "guncellendi": "2026-12-07 17:57",
  "kanallar": [
   {
    "id": "kanald",
@@ -29,12 +29,6 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Haysiyet",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "20:00",
      "baslik": "Güller ve Günahlar",
      "durum": null,
      "bolum": null
@@ -48,6 +42,12 @@
     {
      "saat": "20:00",
      "baslik": "Beyaz'la Joker",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:45",
+     "baslik": "Haysiyet",
      "durum": null,
      "bolum": null
     }
@@ -69,34 +69,34 @@
    "hata": null,
    "program": [
     {
-     "saat": "07:30",
-     "baslik": "atv'de Hafta Sonu",
+     "saat": "08:00",
+     "baslik": "Kahvaltı Haberleri",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "10:00",
-     "baslik": "Nihat Hatipoğlu ile Kur'an ve Sünnet",
+     "baslik": "Müge Anlı İle Tatlı Sert",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "11:20",
-     "baslik": "Dizi TV",
+     "saat": "13:00",
+     "baslik": "atv Gün Ortası",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "12:10",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 11
-    },
-    {
-     "saat": "15:30",
+     "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
      "durum": "tekrar",
      "bolum": 23
+    },
+    {
+     "saat": "16:00",
+     "baslik": "Esra Erol'da",
+     "durum": "canli",
+     "bolum": null
     },
     {
      "saat": "19:00",
@@ -106,24 +106,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "tahmin",
-     "bolum": 1264
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "yeni",
+     "bolum": 24
     },
     {
-     "saat": "23:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
-     "bolum": 11
-    },
-    {
-     "saat": "02:20",
-     "baslik": "Gözleri KaraDeniz",
+     "saat": "00:20",
+     "baslik": "Var Mısın Yok Musun",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "03:00",
+     "baslik": "Gözleri Karadeniz",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
      "baslik": "Hercai",
      "durum": null,
      "bolum": null
@@ -138,33 +138,39 @@
    "hata": null,
    "program": [
     {
+     "saat": "07:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "08:15",
+     "baslik": "Güncel",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
      "saat": "08:30",
+     "baslik": "Güncel",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "10:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "11:00",
-     "baslik": "Kadın",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "12:00",
-     "baslik": "Yaşam",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "14:00",
-     "baslik": "Yaşam",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "15:30",
+     "saat": "13:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:00",
+     "baslik": "Yayında",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -175,31 +181,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yabancı Film",
+     "baslik": "Yerli Film",
      "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "21:45",
-     "baslik": "Yabancı Film",
+     "saat": "22:30",
+     "baslik": "Yerli Film",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "23:15",
-     "baslik": "Yayında",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
+     "saat": "00:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "Müzik",
+     "saat": "03:00",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -243,13 +243,13 @@
      "bolum": null
     },
     {
-     "saat": "15:15",
-     "baslik": "Anne Yarısı",
-     "durum": "tekrar",
+     "saat": "14:30",
+     "baslik": "Ömür Usta",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "17:45",
+     "saat": "17:30",
      "baslik": "Ali İhsan Varol ile Kumbara",
      "durum": "yeni",
      "bolum": null
@@ -263,23 +263,29 @@
     {
      "saat": "20:00",
      "baslik": "Anne Yarısı",
-     "durum": "tahmin",
-     "bolum": null
-    },
-    {
-     "saat": "23:30",
-     "baslik": "Ömür Usta",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "02:15",
+     "saat": "23:15",
+     "baslik": "Yeraltı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "02:00",
+     "baslik": "Ali İhsan Varol ile Kumbara",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:15",
      "baslik": "Şevkat Yerimdar",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "03:45",
+     "saat": "05:00",
      "baslik": "Şahane Hayatım",
      "durum": null,
      "bolum": null
@@ -318,7 +324,7 @@
      "bolum": null
     },
     {
-     "saat": "13:40",
+     "saat": "14:00",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -326,7 +332,7 @@
     {
      "saat": "17:30",
      "baslik": "Lingo Türkiye",
-     "durum": "tekrar",
+     "durum": null,
      "bolum": null
     },
     {
@@ -343,24 +349,30 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "baslik": "Hükümet Kadın | Türk Sineması",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "22:00",
+     "baslik": "Maç Özel",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "23:00",
+     "baslik": "LASK - Fenerbahçe | UEFA Şampiyonlar Ligi Grup Maçları",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:15",
      "baslik": "Teşkilat",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:00",
-     "baslik": "Lingo Türkiye",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:05",
+     "saat": "03:20",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -387,74 +399,50 @@
    "hata": null,
    "program": [
     {
-     "saat": "08:00",
-     "baslik": "Oynat Bakalım",
-     "durum": null,
+     "saat": "07:15",
+     "baslik": "08.30",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "08:30",
-     "baslik": "Gençlik Rüzgarı / Yeni Bölüm",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "10:00",
-     "baslik": "Gazete Magazin / Yeni Bölüm",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "15:30",
-     "baslik": "Gupi / Çizgi Film",
+     "baslik": "09.00",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "16:30",
-     "baslik": "MasterChef Türkiye",
-     "durum": "yeni",
+     "saat": "09:00",
+     "baslik": "12.45",
+     "durum": "canli",
      "bolum": null
     },
     {
-     "saat": "18:45",
-     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
+     "saat": "12:45",
+     "baslik": "16.00",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "16:00",
+     "baslik": "20.00",
      "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "20:00",
-     "baslik": "MasterChef Türkiye / Yeni Bölüm",
+     "baslik": "00.15",
      "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "00:15",
-     "baslik": "%100 Futbol / Yeni Bölüm",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
-     "baslik": "Caner Taslaman İle Aklımdaki Sorular / Yeni Bölüm",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "02:30",
-     "baslik": "Gazete Magazin",
-     "durum": null,
      "bolum": null
     },
     {
      "saat": "04:00",
-     "baslik": "Gençlik Rüzgarı",
+     "baslik": "05.00",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "05:00",
-     "baslik": "Dizi",
+     "baslik": "07.15",
      "durum": null,
      "bolum": null
     }
