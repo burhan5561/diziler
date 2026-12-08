@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-08",
- "guncellendi": "2026-12-08 05:41",
+ "guncellendi": "2026-12-08 18:20",
  "kanallar": [
   {
    "id": "kanald",
@@ -101,7 +101,7 @@
     {
      "saat": "16:00",
      "baslik": "Esra Erol'da",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -175,7 +175,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Güncel",
+     "baslik": "Yayında",
      "durum": "canli",
      "bolum": null
     },
@@ -193,7 +193,7 @@
     },
     {
      "saat": "00:15",
-     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -324,55 +324,49 @@
      "bolum": null
     },
     {
-     "saat": "14:15",
+     "saat": "14:30",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "17:30",
-     "baslik": "Lingo Türkiye",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "19:00",
-     "baslik": "Ana Haber",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "19:55",
+     "saat": "17:40",
      "baslik": "İddiaların Aksine",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "20:00",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "saat": "17:45",
+     "baslik": "Ana Haber",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "18:30",
+     "baslik": "Regaip Gecesi",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:45",
+     "baslik": "Trabzonspor - Jablonec | UEFA Konferans Ligi Grup Maçları",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "23:00",
-     "baslik": "AEK Atina - Galatasaray | UEFA Şampiyonlar Ligi Grup Maçları",
+     "baslik": "Leverkusen -Beşiktaş | UEFA Avrupa Ligi Grup Maçları",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "01:15",
-     "baslik": "O Gün Geldiğinde",
+     "baslik": "Mehmed: Fetihler Sultanı",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:15",
-     "baslik": "Seksenler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:20",
+     "saat": "03:45",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -443,7 +437,7 @@
     {
      "saat": "05:00",
      "baslik": "Dizi",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     }
    ]
