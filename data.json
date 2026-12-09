@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-09",
- "guncellendi": "2026-12-09 02:50",
+ "guncellendi": "2026-12-09 20:46",
  "kanallar": [
   {
    "id": "kanald",
@@ -107,7 +107,7 @@
     {
      "saat": "20:00",
      "baslik": "Var Mısın Yok Musun",
-     "durum": "tahmin",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -181,24 +181,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "22:30",
-     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "saat": "23:15",
+     "baslik": "Yabancı Film",
+     "durum": "tahmin",
+     "bolum": null
+    },
+    {
+     "saat": "01:30",
+     "baslik": "Yabancı Film",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "00:30",
-     "baslik": "Yerli Dizi Tekrarı / Sinema",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:00",
+     "saat": "03:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -300,13 +300,25 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
+     "saat": "06:13",
+     "baslik": "İstiklal Marşı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "06:15",
+     "baslik": "Hayallerinin Peşinde",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "07:00",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "07:30",
+     "saat": "08:00",
      "baslik": "Kalk Gidelim",
      "durum": "tekrar",
      "bolum": null
@@ -349,43 +361,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Hükümet Kadın | Türk Sineması",
+     "baslik": "Taşacak Bu Deniz",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "22:00",
-     "baslik": "Maç Özel",
+     "saat": "00:15",
+     "baslik": "Deli Ve Dahi | Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "23:00",
-     "baslik": "LASK - Fenerbahçe | UEFA Şampiyonlar Ligi Grup Maçları",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "01:15",
-     "baslik": "Teşkilat",
+     "saat": "02:15",
+     "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:20",
+     "saat": "03:00",
      "baslik": "Masumlar Apartmanı",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:43",
-     "baslik": "İstiklal Marşı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:45",
-     "baslik": "Hayallerinin Peşinde",
      "durum": "tekrar",
      "bolum": null
     }
@@ -449,7 +443,7 @@
     {
      "saat": "01:30",
      "baslik": "Zuhal Topal’la Yemekteyiz",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
