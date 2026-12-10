@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-10",
- "guncellendi": "2026-12-10 06:48",
+ "guncellendi": "2026-12-10 22:26",
  "kanallar": [
   {
    "id": "kanald",
@@ -71,7 +71,7 @@
     {
      "saat": "06:00",
      "baslik": "Hercai",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -113,7 +113,7 @@
     {
      "saat": "20:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": 12
     },
     {
@@ -187,7 +187,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "yeni",
      "bolum": null
     },
@@ -443,7 +443,7 @@
     {
      "saat": "01:30",
      "baslik": "Zuhal Topal’la Yemekteyiz",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
