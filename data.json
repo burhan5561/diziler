@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-09",
- "guncellendi": "2026-12-09 20:46",
+ "tarih": "2026-12-10",
+ "guncellendi": "2026-12-10 06:48",
  "kanallar": [
   {
    "id": "kanald",
@@ -69,6 +69,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:00",
+     "baslik": "Hercai",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
      "saat": "08:00",
      "baslik": "Kahvaltı Haberleri",
      "durum": null,
@@ -89,7 +95,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": null,
+     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -106,24 +112,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": "canli",
+     "baslik": "Güneşin Doğduğu Yer",
+     "durum": "yeni",
+     "bolum": 12
+    },
+    {
+     "saat": "00:20",
+     "baslik": "Nihat Hatipoğlu ile Regaip Kandili",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "23:20",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
-     "bolum": 24
-    },
-    {
-     "saat": "02:20",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": "tekrar",
+     "saat": "01:20",
+     "baslik": "HZ. Muhammed: Allah'ın Elçisi / Sinema",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "04:10",
      "baslik": "Gözleri Karadeniz",
      "durum": null,
      "bolum": null
@@ -181,24 +187,18 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "00:15",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "23:15",
-     "baslik": "Yabancı Film",
-     "durum": "tahmin",
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
-     "baslik": "Yabancı Film",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:30",
+     "saat": "03:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -300,25 +300,13 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:13",
-     "baslik": "İstiklal Marşı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "06:15",
-     "baslik": "Hayallerinin Peşinde",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "07:00",
+     "saat": "06:30",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "08:00",
+     "saat": "07:30",
      "baslik": "Kalk Gidelim",
      "durum": "tekrar",
      "bolum": null
@@ -336,7 +324,7 @@
      "bolum": null
     },
     {
-     "saat": "14:00",
+     "saat": "14:15",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -361,14 +349,20 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Taşacak Bu Deniz",
+     "baslik": "Mehmed: Fetihler Sultanı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Deli Ve Dahi | Yabancı Sinema",
+     "saat": "23:00",
+     "baslik": "AEK Atina - Galatasaray | UEFA Şampiyonlar Ligi Grup Maçları",
      "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:15",
+     "baslik": "O Gün Geldiğinde",
+     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -378,8 +372,14 @@
      "bolum": null
     },
     {
-     "saat": "03:00",
-     "baslik": "Masumlar Apartmanı",
+     "saat": "05:43",
+     "baslik": "İstiklal Marşı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:45",
+     "baslik": "Hayallerinin Peşinde",
      "durum": "tekrar",
      "bolum": null
     }
@@ -443,7 +443,7 @@
     {
      "saat": "01:30",
      "baslik": "Zuhal Topal’la Yemekteyiz",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
