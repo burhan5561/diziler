@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-11",
- "guncellendi": "2026-12-11 09:15",
+ "guncellendi": "2026-12-11 23:39",
  "kanallar": [
   {
    "id": "kanald",
@@ -71,7 +71,7 @@
     {
      "saat": "08:30",
      "baslik": "Nihat Hatipoğlu Sorularınızı Cevaplıyor",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -113,14 +113,14 @@
     {
      "saat": "22:00",
      "baslik": "Vahşetin Çağrısı / Yabancı Sinema",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": null
     },
     {
      "saat": "00:00",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 24
+     "bolum": 12
     },
     {
      "saat": "03:00",
@@ -157,7 +157,7 @@
     },
     {
      "saat": "08:30",
-     "baslik": "Yayında",
+     "baslik": "Güncel",
      "durum": "canli",
      "bolum": null
     },
@@ -188,29 +188,29 @@
     {
      "saat": "20:00",
      "baslik": "Yerli Film",
-     "durum": "tahmin",
+     "durum": null,
      "bolum": null
     },
     {
      "saat": "22:30",
-     "baslik": "Yerli Film",
-     "durum": "tekrar",
+     "baslik": "Yayında",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:30",
-     "baslik": "Yerli Dizi Tekrar / Sinema",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:00",
+     "saat": "00:45",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "03:15",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -419,7 +419,7 @@
     {
      "saat": "09:00",
      "baslik": "Gel Konuşalım / Canlı",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -431,6 +431,12 @@
     {
      "saat": "16:00",
      "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "18:45",
+     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
