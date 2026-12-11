@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-10",
- "guncellendi": "2026-12-10 22:26",
+ "tarih": "2026-12-11",
+ "guncellendi": "2026-12-11 09:15",
  "kanallar": [
   {
    "id": "kanald",
@@ -44,12 +44,6 @@
      "baslik": "Beyaz'la Joker",
      "durum": null,
      "bolum": null
-    },
-    {
-     "saat": "20:45",
-     "baslik": "Haysiyet",
-     "durum": null,
-     "bolum": null
     }
    ]
   },
@@ -69,15 +63,15 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:00",
-     "baslik": "Hercai",
+     "saat": "07:00",
+     "baslik": "Kahvaltı Haberleri",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "08:00",
-     "baslik": "Kahvaltı Haberleri",
-     "durum": null,
+     "saat": "08:30",
+     "baslik": "Nihat Hatipoğlu Sorularınızı Cevaplıyor",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -96,7 +90,7 @@
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": null
+     "bolum": 12
     },
     {
      "saat": "16:00",
@@ -112,25 +106,31 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
-     "bolum": 12
-    },
-    {
-     "saat": "00:20",
-     "baslik": "Nihat Hatipoğlu ile Regaip Kandili",
-     "durum": null,
+     "baslik": "Vahşetin Çağrısı / Yabancı Sinema",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "01:20",
-     "baslik": "HZ. Muhammed: Allah'ın Elçisi / Sinema",
-     "durum": null,
+     "saat": "22:00",
+     "baslik": "Vahşetin Çağrısı / Yabancı Sinema",
+     "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:10",
+     "saat": "00:00",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 24
+    },
+    {
+     "saat": "03:00",
      "baslik": "Gözleri Karadeniz",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
+     "baslik": "Hercai",
      "durum": null,
      "bolum": null
     }
@@ -157,7 +157,7 @@
     },
     {
      "saat": "08:30",
-     "baslik": "Güncel",
+     "baslik": "Yayında",
      "durum": "canli",
      "bolum": null
     },
@@ -187,13 +187,19 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "yeni",
+     "baslik": "Yerli Film",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Yerli Dizi",
+     "saat": "22:30",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
+     "baslik": "Yerli Dizi Tekrar / Sinema",
      "durum": "tekrar",
      "bolum": null
     },
@@ -413,7 +419,7 @@
     {
      "saat": "09:00",
      "baslik": "Gel Konuşalım / Canlı",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
