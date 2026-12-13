@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-13",
- "guncellendi": "2026-12-13 07:57",
+ "guncellendi": "2026-12-13 21:57",
  "kanallar": [
   {
    "id": "kanald",
@@ -65,7 +65,7 @@
     {
      "saat": "07:30",
      "baslik": "atv'de Hafta Sonu",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -101,7 +101,7 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": 1266
     },
     {
@@ -169,7 +169,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Film",
+     "baslik": "Yayında",
      "durum": null,
      "bolum": null
     },
@@ -443,7 +443,7 @@
     {
      "saat": "05:00",
      "baslik": "Dizi",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     }
    ]
