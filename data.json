@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-14",
- "guncellendi": "2026-12-14 07:01",
+ "guncellendi": "2026-12-14 23:38",
  "kanallar": [
   {
    "id": "kanald",
@@ -101,7 +101,7 @@
     {
      "saat": "20:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": 25
     },
     {
@@ -181,18 +181,24 @@
     },
     {
      "saat": "23:00",
-     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:00",
+     "saat": "01:45",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "04:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -383,9 +389,52 @@
    "id": "tv8",
    "ad": "TV8",
    "kaynak": "https://www.tv8.com.tr/yayin-akisi",
-   "ok": false,
-   "hata": "Sayfada yayın akışı bulunamadı",
-   "program": []
+   "ok": true,
+   "hata": null,
+   "program": [
+    {
+     "saat": "06:30",
+     "baslik": "Dizi \"Tuzak\"",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "07:15",
+     "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "08:30",
+     "baslik": "Oynat Bakalım",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "09:00",
+     "baslik": "Gel Konuşalım / Canlı",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "12:45",
+     "baslik": "Temizlik Benim İşim / Yeni",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "16:00",
+     "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "MasterChef Türkiye / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    }
+   ]
   }
  ]
 }
