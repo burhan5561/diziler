@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-14",
- "guncellendi": "2026-12-14 23:38",
+ "tarih": "2026-12-15",
+ "guncellendi": "2026-12-15 13:24",
  "kanallar": [
   {
    "id": "kanald",
@@ -70,21 +70,21 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Müge Anlı İle Tatlı Sert",
+     "baslik": "Müge Anlı ile Tatlı Sert",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "13:00",
      "baslik": "atv Gün Ortası",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
      "durum": "tekrar",
-     "bolum": 24
+     "bolum": 25
     },
     {
      "saat": "16:00",
@@ -100,25 +100,25 @@
     },
     {
      "saat": "20:00",
+     "baslik": "Var Mısın Yok Musun",
+     "durum": "tahmin",
+     "bolum": null
+    },
+    {
+     "saat": "23:20",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": 25
     },
     {
-     "saat": "00:20",
+     "saat": "02:20",
      "baslik": "Var Mısın Yok Musun",
-     "durum": null,
+     "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:00",
-     "baslik": "Gözleri Karadeniz",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:30",
-     "baslik": "Hercai",
+     "saat": "05:00",
+     "baslik": "Gözleri KaraDeniz",
      "durum": null,
      "bolum": null
     }
@@ -157,7 +157,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -176,29 +176,23 @@
     {
      "saat": "20:00",
      "baslik": "Yerli Dizi",
-     "durum": "tekrar",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "23:00",
-     "baslik": "Yayında",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "01:45",
+     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:00",
+     "saat": "03:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:30",
+     "saat": "05:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -318,7 +312,7 @@
      "bolum": null
     },
     {
-     "saat": "14:00",
+     "saat": "14:15",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -343,30 +337,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Hükümet Kadın 2 | Türk Sineması",
+     "baslik": "Güneşli Günler",
+     "durum": "tahmin",
+     "bolum": null
+    },
+    {
+     "saat": "23:00",
+     "baslik": "Kızılyıldız - Trabzonspor | UEFA Avrupa Konferans Ligi Grup Maçları",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "22:20",
-     "baslik": "Hızlı Ve Öfkeli 7 | Yabancı Sinema",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:45",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "saat": "01:15",
+     "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:25",
-     "baslik": "Seksenler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:05",
+     "saat": "03:20",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -393,12 +381,6 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
-     "baslik": "Dizi \"Tuzak\"",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
      "saat": "07:15",
      "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
@@ -419,7 +401,7 @@
     {
      "saat": "12:45",
      "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -432,6 +414,18 @@
      "saat": "20:00",
      "baslik": "MasterChef Türkiye / Yeni Bölüm",
      "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Gençlik Rüzgarı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:00",
+     "baslik": "Dizi",
+     "durum": null,
      "bolum": null
     }
    ]
