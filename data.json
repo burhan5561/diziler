@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-16",
- "guncellendi": "2026-12-16 03:09",
+ "guncellendi": "2026-12-16 09:11",
  "kanallar": [
   {
    "id": "kanald",
@@ -65,7 +65,7 @@
     {
      "saat": "08:00",
      "baslik": "Kahvaltı Haberleri",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -145,7 +145,7 @@
     },
     {
      "saat": "08:30",
-     "baslik": "Güncel",
+     "baslik": "Yayında",
      "durum": "canli",
      "bolum": null
     },
@@ -407,7 +407,7 @@
     {
      "saat": "09:00",
      "baslik": "Gel Konuşalım / Canlı",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -437,7 +437,7 @@
     {
      "saat": "01:30",
      "baslik": "Zuhal Topal’la Yemekteyiz",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
