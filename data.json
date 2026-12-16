@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-15",
- "guncellendi": "2026-12-15 13:24",
+ "tarih": "2026-12-16",
+ "guncellendi": "2026-12-16 03:09",
  "kanallar": [
   {
    "id": "kanald",
@@ -77,14 +77,14 @@
     {
      "saat": "13:00",
      "baslik": "atv Gün Ortası",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
      "saat": "14:00",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 25
+     "bolum": null
     },
     {
      "saat": "16:00",
@@ -105,20 +105,20 @@
      "bolum": null
     },
     {
-     "saat": "23:20",
-     "baslik": "Altı Üstü İstanbul",
+     "saat": "00:20",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 25
+     "bolum": 12
     },
     {
-     "saat": "02:20",
+     "saat": "03:00",
      "baslik": "Var Mısın Yok Musun",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:00",
-     "baslik": "Gözleri KaraDeniz",
+     "saat": "05:30",
+     "baslik": "Gözleri Karadeniz",
      "durum": null,
      "bolum": null
     }
@@ -157,7 +157,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -175,13 +175,19 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
-     "durum": "yeni",
+     "baslik": "Yerli Film",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Yerli Dizi",
+     "saat": "22:00",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
+     "baslik": "Yerli Dizi Tekrarı / Sinema",
      "durum": "tekrar",
      "bolum": null
     },
@@ -312,7 +318,7 @@
      "bolum": null
     },
     {
-     "saat": "14:15",
+     "saat": "14:00",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -337,24 +343,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Güneşli Günler",
-     "durum": "tahmin",
-     "bolum": null
-    },
-    {
-     "saat": "23:00",
-     "baslik": "Kızılyıldız - Trabzonspor | UEFA Avrupa Konferans Ligi Grup Maçları",
+     "baslik": "Evlilik Güzeldir",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "01:15",
-     "baslik": "Güneşli Günler",
+     "saat": "00:15",
+     "baslik": "Teşkilat",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:20",
+     "saat": "02:20",
+     "baslik": "Seksenler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:05",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -381,6 +387,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:30",
+     "baslik": "Tuzak",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "07:15",
      "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
@@ -389,19 +401,19 @@
     {
      "saat": "08:30",
      "baslik": "Oynat Bakalım",
-     "durum": null,
+     "durum": "tekrar",
      "bolum": null
     },
     {
      "saat": "09:00",
      "baslik": "Gel Konuşalım / Canlı",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "12:45",
-     "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "canli",
+     "baslik": "Temizlik Benim İşim / Yeni Bölüm",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -417,15 +429,27 @@
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "Gençlik Rüzgarı",
+     "saat": "00:15",
+     "baslik": "Temizlik Benim İşim",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:00",
-     "baslik": "Dizi",
+     "saat": "01:30",
+     "baslik": "Zuhal Topal’la Yemekteyiz",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "03:30",
+     "baslik": "Gel Konuşalım",
      "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "04:30",
+     "baslik": "Oynat Bakalım",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
