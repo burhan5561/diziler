@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-16",
- "guncellendi": "2026-12-16 18:14",
+ "tarih": "2026-12-17",
+ "guncellendi": "2026-12-17 00:27",
  "kanallar": [
   {
    "id": "kanald",
@@ -63,6 +63,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:00",
+     "baslik": "Hercai",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "08:00",
      "baslik": "Kahvaltı Haberleri",
      "durum": null,
@@ -89,7 +95,7 @@
     {
      "saat": "16:00",
      "baslik": "Esra Erol'da",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -100,24 +106,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": "tahmin",
-     "bolum": null
+     "baslik": "Güneşin Doğduğu Yer",
+     "durum": "yeni",
+     "bolum": 13
     },
     {
      "saat": "00:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 12
-    },
-    {
-     "saat": "03:00",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": "tekrar",
+     "baslik": "Nihat Hatipoğlu ile Dosta Doğru",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:30",
+     "saat": "01:20",
+     "baslik": "Var Mısın Yok Musun",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
      "baslik": "Gözleri Karadeniz",
      "durum": null,
      "bolum": null
@@ -163,7 +169,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Yayında",
+     "baslik": "Güncel",
      "durum": "canli",
      "bolum": null
     },
@@ -175,18 +181,12 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Film",
-     "durum": "tahmin",
+     "baslik": "Yerli Dizi",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "22:00",
-     "baslik": "Yerli Film",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "00:30",
+     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -318,7 +318,7 @@
      "bolum": null
     },
     {
-     "saat": "14:00",
+     "saat": "14:15",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -343,24 +343,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Evlilik Güzeldir",
+     "baslik": "Güneşli Günler",
+     "durum": "tahmin",
+     "bolum": null
+    },
+    {
+     "saat": "23:00",
+     "baslik": "Kızılyıldız - Trabzonspor | UEFA Avrupa Konferans Ligi Grup Maçları",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Teşkilat",
+     "saat": "01:15",
+     "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:20",
-     "baslik": "Seksenler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:05",
+     "saat": "03:45",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -431,7 +431,7 @@
     {
      "saat": "00:15",
      "baslik": "Temizlik Benim İşim",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
