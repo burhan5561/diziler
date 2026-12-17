@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-17",
- "guncellendi": "2026-12-17 13:52",
+ "guncellendi": "2026-12-17 21:07",
  "kanallar": [
   {
    "id": "kanald",
@@ -83,7 +83,7 @@
     {
      "saat": "13:00",
      "baslik": "atv Gün Ortası",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -107,7 +107,7 @@
     {
      "saat": "20:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tahmin",
+     "durum": "canli",
      "bolum": 13
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -181,7 +181,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "yeni",
      "bolum": null
     },
