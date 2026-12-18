@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-17",
- "guncellendi": "2026-12-17 21:07",
+ "tarih": "2026-12-18",
+ "guncellendi": "2026-12-18 13:26",
  "kanallar": [
   {
    "id": "kanald",
@@ -63,14 +63,14 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:00",
-     "baslik": "Hercai",
+     "saat": "07:00",
+     "baslik": "Kahvaltı Haberleri",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "08:00",
-     "baslik": "Kahvaltı Haberleri",
+     "saat": "08:30",
+     "baslik": "Nihat Hatipoğlu Sorularınızı Cevaplıyor",
      "durum": null,
      "bolum": null
     },
@@ -83,14 +83,14 @@
     {
      "saat": "13:00",
      "baslik": "atv Gün Ortası",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": null
+     "bolum": 13
     },
     {
      "saat": "16:00",
@@ -106,24 +106,24 @@
     },
     {
      "saat": "20:00",
+     "baslik": "Dayı: Bir Adamın Hikayesi / Yerli Sinema",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "22:40",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": 13
     },
     {
-     "saat": "00:20",
-     "baslik": "Nihat Hatipoğlu ile Dosta Doğru",
-     "durum": null,
-     "bolum": null
+     "saat": "01:40",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 25
     },
     {
-     "saat": "01:20",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "04:00",
+     "saat": "04:20",
      "baslik": "Gözleri Karadeniz",
      "durum": null,
      "bolum": null
@@ -163,7 +163,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -181,13 +181,19 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "yeni",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Yerli Dizi",
+     "saat": "22:00",
+     "baslik": "Yerli Dizi Tekrarı / Sinema",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
+     "baslik": "Yerli Dizi Tekrar / Sinema",
      "durum": "tekrar",
      "bolum": null
     },
@@ -419,6 +425,12 @@
     {
      "saat": "16:00",
      "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "18:45",
+     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
