@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-19",
- "guncellendi": "2026-12-19 12:56",
+ "guncellendi": "2026-12-19 20:23",
  "kanallar": [
   {
    "id": "kanald",
@@ -71,7 +71,7 @@
     {
      "saat": "10:00",
      "baslik": "Var Mısın Yok Musun",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -95,7 +95,7 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -133,7 +133,7 @@
     },
     {
      "saat": "11:00",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -157,14 +157,14 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yabancı Film",
-     "durum": "tahmin",
+     "baslik": "Yayında",
+     "durum": null,
      "bolum": null
     },
     {
      "saat": "22:15",
      "baslik": "Yabancı Film",
-     "durum": "tekrar",
+     "durum": null,
      "bolum": null
     },
     {
@@ -400,7 +400,7 @@
     },
     {
      "saat": "16:30",
-     "baslik": "MasterChef Türkiye",
+     "baslik": "Survivor 2027 Seçmeler",
      "durum": "yeni",
      "bolum": null
     },
