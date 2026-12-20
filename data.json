@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-19",
- "guncellendi": "2026-12-19 20:23",
+ "tarih": "2026-12-20",
+ "guncellendi": "2026-12-20 12:59",
  "kanallar": [
   {
    "id": "kanald",
@@ -70,21 +70,27 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Var Mısın Yok Musun",
+     "baslik": "Nihat Hatipoğlu ile Kur'an ve Sünnet",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "13:00",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
+     "saat": "11:20",
+     "baslik": "Dizi TV",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "16:00",
+     "saat": "12:10",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": 13
+    },
+    {
+     "saat": "15:30",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 25
     },
     {
      "saat": "19:00",
@@ -95,14 +101,14 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "canli",
-     "bolum": null
+     "durum": "yeni",
+     "bolum": 1268
     },
     {
      "saat": "00:20",
-     "baslik": "Altı Üstü İstanbul",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 25
+     "bolum": 13
     },
     {
      "saat": "03:00",
@@ -126,15 +132,21 @@
    "hata": null,
    "program": [
     {
-     "saat": "08:00",
+     "saat": "08:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
      "saat": "11:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
+     "baslik": "Kadın",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "12:00",
+     "baslik": "Yayında",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -157,30 +169,36 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "22:45",
+     "baslik": "Yerli Film",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "22:15",
+     "saat": "01:00",
      "baslik": "Yabancı Film",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "02:45",
+     "baslik": "Müzik",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:00",
+     "saat": "05:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -387,20 +405,26 @@
      "bolum": null
     },
     {
-     "saat": "10:00",
+     "saat": "09:45",
+     "baslik": "Kral Şakir: Mikrop Avcıları Cumburlop / Çizgi Film",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "11:30",
      "baslik": "Gazete Magazin / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "15:30",
-     "baslik": "Gupi / Çizgi Film",
-     "durum": null,
+     "saat": "16:30",
+     "baslik": "Survivor 2027 Seçmeler",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "16:30",
-     "baslik": "Survivor 2027 Seçmeler",
+     "saat": "19:40",
+     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
