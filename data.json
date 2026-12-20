@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-20",
- "guncellendi": "2026-12-20 12:59",
+ "guncellendi": "2026-12-20 20:33",
  "kanallar": [
   {
    "id": "kanald",
@@ -59,70 +59,9 @@
    "id": "atv",
    "ad": "ATV",
    "kaynak": "https://www.atv.com.tr/yayin-akisi",
-   "ok": true,
-   "hata": null,
-   "program": [
-    {
-     "saat": "07:30",
-     "baslik": "atv'de Hafta Sonu",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "10:00",
-     "baslik": "Nihat Hatipoğlu ile Kur'an ve Sünnet",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "11:20",
-     "baslik": "Dizi TV",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "12:10",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
-     "bolum": 13
-    },
-    {
-     "saat": "15:30",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
-     "bolum": 25
-    },
-    {
-     "saat": "19:00",
-     "baslik": "atv Ana Haber",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "20:00",
-     "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "yeni",
-     "bolum": 1268
-    },
-    {
-     "saat": "00:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 13
-    },
-    {
-     "saat": "03:00",
-     "baslik": "Bir Gece Masalı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:30",
-     "baslik": "Hercai",
-     "durum": null,
-     "bolum": null
-    }
-   ]
+   "ok": false,
+   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://www.atv.com.tr/yayin-akisi",
+   "program": []
   },
   {
    "id": "star",
@@ -145,7 +84,7 @@
     },
     {
      "saat": "12:00",
-     "baslik": "Yayında",
+     "baslik": "Yaşam",
      "durum": "yeni",
      "bolum": null
     },
@@ -169,7 +108,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
