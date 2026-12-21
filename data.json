@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-21",
- "guncellendi": "2026-12-21 14:39",
+ "tarih": "2026-12-22",
+ "guncellendi": "2026-12-22 00:21",
  "kanallar": [
   {
    "id": "kanald",
@@ -63,6 +63,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:00",
+     "baslik": "Hercai",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "08:00",
      "baslik": "Kahvaltı Haberleri",
      "durum": null,
@@ -70,7 +76,7 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Müge Anlı İle Tatlı Sert",
+     "baslik": "Müge Anlı ile Tatlı Sert",
      "durum": null,
      "bolum": null
     },
@@ -83,8 +89,8 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
-     "bolum": 25
+     "durum": "tekrar",
+     "bolum": 26
     },
     {
      "saat": "16:00",
@@ -99,26 +105,32 @@
      "bolum": null
     },
     {
-     "saat": "20:00",
+     "saat": "19:45",
+     "baslik": "Kupa Günlüğü",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:30",
+     "baslik": "Fenerbahçe - Erzincanspor Ziraat Türkiye Kupası",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "22:45",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "yeni",
+     "durum": "tekrar",
      "bolum": 26
     },
     {
-     "saat": "00:20",
-     "baslik": "Var Mısın Yok Musun",
+     "saat": "02:00",
+     "baslik": "Gizli Görev / Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "03:00",
+     "saat": "04:00",
      "baslik": "Bir Gece Masalı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:30",
-     "baslik": "Hercai",
      "durum": null,
      "bolum": null
     }
@@ -157,7 +169,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -175,18 +187,12 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yabancı Film",
-     "durum": "tahmin",
+     "baslik": "Yerli Dizi",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "22:30",
-     "baslik": "Yabancı Film",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "00:30",
+     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -343,24 +349,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Güneşli Günler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "23:30",
-     "baslik": "Ateş Yağmuru | Yabancı Sinema",
+     "baslik": "Mehmed: Fetihler Sultanı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "01:10",
+     "saat": "00:15",
      "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:40",
+     "saat": "02:35",
+     "baslik": "Seksenler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:25",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -387,12 +393,6 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
-     "baslik": "Dizi \"Tuzak\"",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
      "saat": "07:15",
      "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
@@ -413,7 +413,7 @@
     {
      "saat": "12:45",
      "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -426,6 +426,18 @@
      "saat": "20:00",
      "baslik": "MasterChef Türkiye / Yeni Bölüm",
      "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Gençlik Rüzgarı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:00",
+     "baslik": "Dizi",
+     "durum": null,
      "bolum": null
     }
    ]
