@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-20",
- "guncellendi": "2026-12-20 20:33",
+ "tarih": "2026-12-21",
+ "guncellendi": "2026-12-21 14:39",
  "kanallar": [
   {
    "id": "kanald",
@@ -59,9 +59,70 @@
    "id": "atv",
    "ad": "ATV",
    "kaynak": "https://www.atv.com.tr/yayin-akisi",
-   "ok": false,
-   "hata": "HTTPError: 403 Client Error: Forbidden for url: https://www.atv.com.tr/yayin-akisi",
-   "program": []
+   "ok": true,
+   "hata": null,
+   "program": [
+    {
+     "saat": "08:00",
+     "baslik": "Kahvaltı Haberleri",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "10:00",
+     "baslik": "Müge Anlı İle Tatlı Sert",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "13:00",
+     "baslik": "atv Gün Ortası",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "14:00",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "canli",
+     "bolum": 25
+    },
+    {
+     "saat": "16:00",
+     "baslik": "Esra Erol'da",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "19:00",
+     "baslik": "atv Ana Haber",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "yeni",
+     "bolum": 26
+    },
+    {
+     "saat": "00:20",
+     "baslik": "Var Mısın Yok Musun",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "03:00",
+     "baslik": "Bir Gece Masalı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
+     "baslik": "Hercai",
+     "durum": null,
+     "bolum": null
+    }
+   ]
   },
   {
    "id": "star",
@@ -71,33 +132,39 @@
    "hata": null,
    "program": [
     {
+     "saat": "07:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
      "saat": "08:15",
+     "baslik": "Güncel",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "08:30",
+     "baslik": "Güncel",
+     "durum": "canli",
+     "bolum": null
+    },
+    {
+     "saat": "10:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "11:00",
-     "baslik": "Kadın",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "12:00",
-     "baslik": "Yaşam",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "14:00",
-     "baslik": "Yaşam",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "15:30",
-     "baslik": "Yerli Dizi",
+     "saat": "13:15",
+     "baslik": "Yayında",
      "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:00",
+     "baslik": "Güncel",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -108,36 +175,30 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "22:45",
-     "baslik": "Yerli Film",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "01:00",
      "baslik": "Yabancı Film",
-     "durum": null,
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "02:45",
-     "baslik": "Müzik",
+     "saat": "22:30",
+     "baslik": "Yabancı Film",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:00",
+     "saat": "00:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:30",
+     "saat": "03:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -176,7 +237,7 @@
      "bolum": null
     },
     {
-     "saat": "14:15",
+     "saat": "15:00",
      "baslik": "Ömür Usta",
      "durum": "yeni",
      "bolum": null
@@ -200,7 +261,7 @@
      "bolum": null
     },
     {
-     "saat": "23:00",
+     "saat": "23:15",
      "baslik": "Ömür Usta",
      "durum": "tahmin",
      "bolum": null
@@ -218,7 +279,7 @@
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "04:30",
      "baslik": "Şahane Hayatım",
      "durum": null,
      "bolum": null
@@ -257,7 +318,7 @@
      "bolum": null
     },
     {
-     "saat": "14:00",
+     "saat": "14:15",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -282,24 +343,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Evlilik Güzeldir",
+     "baslik": "Güneşli Günler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "23:30",
+     "baslik": "Ateş Yağmuru | Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
-     "baslik": "Teşkilat",
+     "saat": "01:10",
+     "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:20",
-     "baslik": "Seksenler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:05",
+     "saat": "03:40",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -327,43 +388,37 @@
    "program": [
     {
      "saat": "06:30",
-     "baslik": "Tuzak",
-     "durum": null,
+     "baslik": "Dizi \"Tuzak\"",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "08:00",
-     "baslik": "Oynat Bakalım",
-     "durum": "tekrar",
+     "saat": "07:15",
+     "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "08:30",
-     "baslik": "Gençlik Rüzgarı / Yeni Bölüm",
-     "durum": "yeni",
+     "baslik": "Oynat Bakalım",
+     "durum": null,
      "bolum": null
     },
     {
-     "saat": "09:45",
-     "baslik": "Kral Şakir: Mikrop Avcıları Cumburlop / Çizgi Film",
-     "durum": "yeni",
+     "saat": "09:00",
+     "baslik": "Gel Konuşalım / Canlı",
+     "durum": "canli",
      "bolum": null
     },
     {
-     "saat": "11:30",
-     "baslik": "Gazete Magazin / Yeni Bölüm",
-     "durum": "yeni",
+     "saat": "12:45",
+     "baslik": "Temizlik Benim İşim / Yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
-     "saat": "16:30",
-     "baslik": "Survivor 2027 Seçmeler",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "19:40",
-     "baslik": "Survivor 2027 Seçmeler / Yeni Bölüm",
+     "saat": "16:00",
+     "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
@@ -371,30 +426,6 @@
      "saat": "20:00",
      "baslik": "MasterChef Türkiye / Yeni Bölüm",
      "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "00:15",
-     "baslik": "Temizlik Benim İşim",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
-     "baslik": "Zuhal Topal‘la Yemekteyiz",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "03:30",
-     "baslik": "Gel Konuşalım",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "05:30",
-     "baslik": "Oynat Bakalım",
-     "durum": "tekrar",
      "bolum": null
     }
    ]
