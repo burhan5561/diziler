@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-22",
- "guncellendi": "2026-12-22 00:21",
+ "guncellendi": "2026-12-22 14:16",
  "kanallar": [
   {
    "id": "kanald",
@@ -89,7 +89,7 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": 26
     },
     {
@@ -112,7 +112,7 @@
     },
     {
      "saat": "20:30",
-     "baslik": "Fenerbahçe - Erzincanspor Ziraat Türkiye Kupası",
+     "baslik": "Fenerbahçe - Erzincanspor",
      "durum": null,
      "bolum": null
     },
@@ -169,7 +169,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -307,7 +307,7 @@
     },
     {
      "saat": "07:30",
-     "baslik": "Kalk Gidelim",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -349,24 +349,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Mehmed: Fetihler Sultanı",
+     "baslik": "Taşacak Bu Deniz",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "00:15",
-     "baslik": "Güneşli Günler",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:35",
+     "saat": "02:50",
      "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:25",
+     "saat": "03:30",
      "baslik": "Masumlar Apartmanı",
      "durum": "tekrar",
      "bolum": null
@@ -413,7 +413,7 @@
     {
      "saat": "12:45",
      "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
