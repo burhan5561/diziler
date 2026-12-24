@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-24",
- "guncellendi": "2026-12-24 14:18",
+ "guncellendi": "2026-12-24 22:18",
  "kanallar": [
   {
    "id": "kanald",
@@ -89,7 +89,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -107,7 +107,7 @@
     {
      "saat": "20:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": 14
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -181,8 +181,8 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Dizi",
-     "durum": "tahmin",
+     "baslik": "Yayında",
+     "durum": null,
      "bolum": null
     },
     {
