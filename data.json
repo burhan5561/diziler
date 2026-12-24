@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-23",
- "guncellendi": "2026-12-23 22:23",
+ "tarih": "2026-12-24",
+ "guncellendi": "2026-12-24 14:18",
  "kanallar": [
   {
    "id": "kanald",
@@ -89,7 +89,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -105,28 +105,22 @@
      "bolum": null
     },
     {
-     "saat": "19:45",
-     "baslik": "Kupa Günlüğü",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "20:30",
-     "baslik": "Galatasaray - Muş Spor",
-     "durum": "canli",
-     "bolum": null
-    },
-    {
-     "saat": "22:45",
+     "saat": "20:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
-     "bolum": 13
+     "durum": "yeni",
+     "bolum": 14
     },
     {
-     "saat": "02:00",
-     "baslik": "Öncü Kuvvet / Yabancı Sinema",
+     "saat": "00:20",
+     "baslik": "Nihat Hatipoğlu ile Dosta Doğru",
      "durum": null,
      "bolum": null
+    },
+    {
+     "saat": "01:20",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 26
     },
     {
      "saat": "04:00",
@@ -169,7 +163,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -187,18 +181,12 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": null,
+     "baslik": "Yerli Dizi",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "22:15",
-     "baslik": "Yerli Film",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:30",
+     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -306,14 +294,14 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
+     "saat": "06:40",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "07:30",
-     "baslik": "Yerli Dizi",
+     "saat": "07:40",
+     "baslik": "Kalk Gidelim",
      "durum": "tekrar",
      "bolum": null
     },
@@ -355,36 +343,30 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Taşacak Bu Deniz",
+     "baslik": "Evlilik Güzeldir",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "00:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:50",
+     "saat": "02:45",
      "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:30",
-     "baslik": "Masumlar Apartmanı",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:43",
+     "saat": "05:53",
      "baslik": "İstiklal Marşı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:45",
+     "saat": "05:55",
      "baslik": "Hayallerinin Peşinde",
      "durum": "tekrar",
      "bolum": null
