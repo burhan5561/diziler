@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-25",
- "guncellendi": "2026-12-25 22:06",
+ "tarih": "2026-12-26",
+ "guncellendi": "2026-12-26 13:53",
  "kanallar": [
   {
    "id": "kanald",
@@ -38,12 +38,6 @@
      "baslik": "Daha 17",
      "durum": null,
      "bolum": null
-    },
-    {
-     "saat": "20:00",
-     "baslik": "Beyaz'la Joker",
-     "durum": null,
-     "bolum": null
     }
    ]
   },
@@ -63,40 +57,28 @@
    "hata": null,
    "program": [
     {
-     "saat": "07:00",
-     "baslik": "Kahvaltı Haberleri",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "08:30",
-     "baslik": "Nihat Hatipoğlu Sorularınızı Cevaplıyor",
+     "saat": "07:30",
+     "baslik": "atv'de Hafta Sonu",
      "durum": null,
      "bolum": null
     },
     {
      "saat": "10:00",
-     "baslik": "Müge Anlı ile Tatlı Sert",
+     "baslik": "Evde Tek Başına / Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "13:00",
-     "baslik": "atv Gün Ortası",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "14:00",
+     "saat": "12:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": 14
     },
     {
-     "saat": "16:00",
-     "baslik": "Esra Erol'da",
-     "durum": null,
-     "bolum": null
+     "saat": "15:30",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 26
     },
     {
      "saat": "19:00",
@@ -106,21 +88,15 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Evde Tek Başına / Yabancı Sinema",
-     "durum": "canli",
-     "bolum": null
+     "baslik": "Kim Milyoner Olmak İster?",
+     "durum": "yeni",
+     "bolum": 1269
     },
     {
-     "saat": "22:20",
-     "baslik": "Altı Üstü İstanbul",
+     "saat": "00:20",
+     "baslik": "Güneşin Doğduğu Yer",
      "durum": "tekrar",
-     "bolum": 26
-    },
-    {
-     "saat": "01:30",
-     "baslik": "Güvenlik / Yabancı Sinema",
-     "durum": null,
-     "bolum": null
+     "bolum": 14
     },
     {
      "saat": "03:00",
@@ -151,32 +127,26 @@
     },
     {
      "saat": "08:15",
-     "baslik": "Güncel",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "08:30",
-     "baslik": "Güncel",
-     "durum": "canli",
-     "bolum": null
-    },
-    {
-     "saat": "10:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "saat": "10:45",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "15:00",
-     "baslik": "Güncel",
-     "durum": "canli",
+     "saat": "14:00",
+     "baslik": "Yaşam",
+     "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "15:30",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
      "bolum": null
     },
     {
@@ -187,30 +157,36 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Film",
-     "durum": null,
+     "baslik": "Yabancı Film",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "22:00",
-     "baslik": "Yayında",
+     "saat": "21:45",
+     "baslik": "Yabancı Film",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "00:45",
+     "saat": "23:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:00",
+     "saat": "02:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "04:00",
+     "baslik": "Müzik",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -399,32 +375,32 @@
      "bolum": null
     },
     {
-     "saat": "07:15",
-     "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
-     "saat": "08:30",
+     "saat": "08:00",
      "baslik": "Oynat Bakalım",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "09:00",
-     "baslik": "Gel Konuşalım / Canlı",
+     "saat": "08:30",
+     "baslik": "Gençlik Rüzgarı / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "12:45",
-     "baslik": "Temizlik Benim İşim / Yeni Bölüm",
+     "saat": "10:00",
+     "baslik": "Gazete Magazin / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "16:00",
-     "baslik": "Zuhal Topal’la Yemekteyiz / Yeni Bölüm",
+     "saat": "15:30",
+     "baslik": "Gupi / Çizgi Film",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "16:30",
+     "baslik": "Survivor 2027 Seçmeler",
      "durum": "yeni",
      "bolum": null
     },
@@ -442,7 +418,7 @@
     },
     {
      "saat": "01:30",
-     "baslik": "Zuhal Topal’la Yemekteyiz",
+     "baslik": "Zuhal Topal‘la Yemekteyiz",
      "durum": null,
      "bolum": null
     },
@@ -453,7 +429,7 @@
      "bolum": null
     },
     {
-     "saat": "04:30",
+     "saat": "05:30",
      "baslik": "Oynat Bakalım",
      "durum": "tekrar",
      "bolum": null
