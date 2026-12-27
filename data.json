@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-27",
- "guncellendi": "2026-12-27 14:01",
+ "guncellendi": "2026-12-27 21:17",
  "kanallar": [
   {
    "id": "kanald",
@@ -71,7 +71,7 @@
     {
      "saat": "12:10",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
+     "durum": "tekrar",
      "bolum": 26
     },
     {
@@ -89,7 +89,7 @@
     {
      "saat": "20:00",
      "baslik": "Kim Milyoner Olmak İster?",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": 1270
     },
     {
@@ -145,7 +145,7 @@
     },
     {
      "saat": "14:00",
-     "baslik": "Yayında",
+     "baslik": "Yaşam",
      "durum": "yeni",
      "bolum": null
     },
@@ -163,7 +163,7 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Film",
+     "baslik": "Yayında",
      "durum": null,
      "bolum": null
     },
