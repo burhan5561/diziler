@@ -1,13 +1,13 @@
 {
- "tarih": "2026-12-28",
- "guncellendi": "2026-12-28 15:55",
+ "tarih": "2026-12-29",
+ "guncellendi": "2026-12-29 02:05",
  "kanallar": [
   {
    "id": "kanald",
    "ad": "Kanal D",
    "kaynak": "https://www.kanald.com.tr/yayin-akisi",
-   "ok": true,
-   "hata": null,
+   "ok": false,
+   "hata": "Sayfada yayın akışı bulunamadı",
    "program": [
     {
      "saat": "20:00",
@@ -18,12 +18,6 @@
     {
      "saat": "20:00",
      "baslik": "Karakuyu",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "20:00",
-     "baslik": "Uzak Şehir",
      "durum": null,
      "bolum": null
     }
@@ -52,7 +46,7 @@
     },
     {
      "saat": "10:00",
-     "baslik": "Müge Anlı İle Tatlı Sert",
+     "baslik": "Müge Anlı ile Tatlı Sert",
      "durum": null,
      "bolum": null
     },
@@ -65,8 +59,8 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
-     "bolum": 26
+     "durum": "tekrar",
+     "bolum": null
     },
     {
      "saat": "16:00",
@@ -82,9 +76,9 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "yeni",
-     "bolum": 27
+     "baslik": "Var Mısın Yok Musun",
+     "durum": null,
+     "bolum": null
     },
     {
      "saat": "20:00",
@@ -94,9 +88,9 @@
     },
     {
      "saat": "00:20",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": null,
-     "bolum": null
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 27
     },
     {
      "saat": "03:00",
@@ -145,7 +139,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Yayında",
+     "baslik": "Güncel",
      "durum": "canli",
      "bolum": null
     },
@@ -157,24 +151,18 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yabancı Film",
-     "durum": "tahmin",
+     "baslik": "Yerli Dizi",
+     "durum": "yeni",
      "bolum": null
     },
     {
-     "saat": "22:45",
-     "baslik": "Yabancı Film",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "01:30",
+     "saat": "00:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:30",
+     "saat": "03:00",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -375,12 +363,6 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:30",
-     "baslik": "Dizi \"Tuzak\"",
-     "durum": "yeni",
-     "bolum": null
-    },
-    {
      "saat": "07:15",
      "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
@@ -401,7 +383,7 @@
     {
      "saat": "12:45",
      "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -414,6 +396,18 @@
      "saat": "20:00",
      "baslik": "MasterChef Türkiye / Yeni Bölüm",
      "durum": "yeni",
+     "bolum": null
+    },
+    {
+     "saat": "04:00",
+     "baslik": "Gençlik Rüzgarı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:00",
+     "baslik": "Dizi",
+     "durum": null,
      "bolum": null
     }
    ]
