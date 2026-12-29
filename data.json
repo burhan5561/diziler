@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-29",
- "guncellendi": "2026-12-29 02:05",
+ "guncellendi": "2026-12-29 15:13",
  "kanallar": [
   {
    "id": "kanald",
@@ -59,7 +59,7 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -76,31 +76,25 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Var Mısın Yok Musun",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "20:00",
-     "baslik": "HAMAL",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:20",
      "baslik": "Altı Üstü İstanbul",
      "durum": "tekrar",
      "bolum": 27
     },
     {
-     "saat": "03:00",
-     "baslik": "Bir Gece Masalı",
+     "saat": "23:20",
+     "baslik": "Güneşin Doğduğu Yer",
+     "durum": "tekrar",
+     "bolum": 14
+    },
+    {
+     "saat": "02:00",
+     "baslik": "Otel Franco / Yabancı Sinema",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:30",
-     "baslik": "Hercai",
+     "saat": "04:00",
+     "baslik": "Bir Gece Masalı",
      "durum": null,
      "bolum": null
     }
@@ -139,7 +133,7 @@
     },
     {
      "saat": "15:00",
-     "baslik": "Güncel",
+     "baslik": "Yayında",
      "durum": "canli",
      "bolum": null
     },
@@ -264,12 +258,6 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:00",
-     "baslik": "Hayallerinin Peşinde",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
      "saat": "06:45",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
      "durum": "tekrar",
@@ -294,13 +282,13 @@
      "bolum": null
     },
     {
-     "saat": "14:15",
+     "saat": "14:00",
      "baslik": "Aykut Enişte | Türk Sineması",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "16:15",
+     "saat": "16:00",
      "baslik": "Ördeklerin Göçü | Yabancı Sinema",
      "durum": null,
      "bolum": null
@@ -348,9 +336,15 @@
      "bolum": null
     },
     {
-     "saat": "05:58",
+     "saat": "05:38",
      "baslik": "İstiklal Marşı",
      "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:40",
+     "baslik": "Lingo Türkiye",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
@@ -383,7 +377,7 @@
     {
      "saat": "12:45",
      "baslik": "Temizlik Benim İşim / Yeni",
-     "durum": "yeni",
+     "durum": "canli",
      "bolum": null
     },
     {
