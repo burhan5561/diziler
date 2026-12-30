@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-29",
- "guncellendi": "2026-12-29 23:32",
+ "tarih": "2026-12-30",
+ "guncellendi": "2026-12-30 14:42",
  "kanallar": [
   {
    "id": "kanald",
@@ -9,12 +9,6 @@
    "ok": false,
    "hata": "Sayfada yayın akışı bulunamadı",
    "program": [
-    {
-     "saat": "20:00",
-     "baslik": "Susuz Yaz",
-     "durum": null,
-     "bolum": null
-    },
     {
      "saat": "20:00",
      "baslik": "Karakuyu",
@@ -59,7 +53,7 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -76,9 +70,9 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": "tekrar",
-     "bolum": 27
+     "baslik": "Hababam Sınıfı Merhaba / Yerli Sinema",
+     "durum": null,
+     "bolum": null
     },
     {
      "saat": "20:00",
@@ -87,20 +81,26 @@
      "bolum": null
     },
     {
-     "saat": "23:20",
-     "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
-     "bolum": 14
+     "saat": "22:30",
+     "baslik": "Pilav Üstü Aşk / Yerli Sinema",
+     "durum": "tahmin",
+     "bolum": null
     },
     {
-     "saat": "02:00",
-     "baslik": "Otel Franco / Yabancı Sinema",
+     "saat": "00:30",
+     "baslik": "Pilav Üstü Aşk / Yerli Sinema",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "02:30",
+     "baslik": "Bir Gece Masalı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "Bir Gece Masalı",
+     "saat": "05:00",
+     "baslik": "Hercai",
      "durum": null,
      "bolum": null
     }
@@ -133,7 +133,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -151,12 +151,18 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yayında",
-     "durum": "yeni",
+     "baslik": "Yerli Film",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "22:30",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "00:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -260,9 +266,100 @@
    "id": "trt1",
    "ad": "TRT 1",
    "kaynak": "https://www.trt1.com.tr/yayin-akisi",
-   "ok": false,
-   "hata": "Sayfada yayın akışı bulunamadı",
-   "program": []
+   "ok": true,
+   "hata": null,
+   "program": [
+    {
+     "saat": "06:45",
+     "baslik": "Yeşil Deniz",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "09:15",
+     "baslik": "Ördeklerin Göçü | Yabancı Sinema",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "10:45",
+     "baslik": "Alişan İle Hayata Gülümse",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "13:00",
+     "baslik": "Seksenler",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "14:05",
+     "baslik": "Bana Masal Anlatma | Türk Sineması",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:55",
+     "baslik": "Vizontele | Türk Sineması",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "17:45",
+     "baslik": "Lingo Türkiye",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "19:00",
+     "baslik": "Ana Haber",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "19:55",
+     "baslik": "İddiaların Aksine",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "Taşacak Bu Deniz",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "00:15",
+     "baslik": "Güneşli Günler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "02:15",
+     "baslik": "Bana Masal Anlatma | Türk Sineması",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:55",
+     "baslik": "Vizontele | Türk Sineması",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:23",
+     "baslik": "İstiklal Marşı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "05:25",
+     "baslik": "Leyla İle Mecnun",
+     "durum": "tekrar",
+     "bolum": null
+    }
+   ]
   },
   {
    "id": "tv8",
@@ -272,6 +369,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:30",
+     "baslik": "Tuzak",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "07:15",
      "baslik": "Ebru ile 8'de Sağlık / Yeni Bölüm",
      "durum": "yeni",
@@ -280,18 +383,18 @@
     {
      "saat": "08:30",
      "baslik": "Oynat Bakalım",
-     "durum": null,
+     "durum": "tekrar",
      "bolum": null
     },
     {
      "saat": "09:00",
      "baslik": "Gel Konuşalım / Canlı",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
      "saat": "12:45",
-     "baslik": "Temizlik Benim İşim / Yeni",
+     "baslik": "Temizlik Benim İşim / Yeni Bölüm",
      "durum": "yeni",
      "bolum": null
     },
@@ -308,15 +411,27 @@
      "bolum": null
     },
     {
-     "saat": "04:00",
-     "baslik": "Gençlik Rüzgarı",
+     "saat": "00:15",
+     "baslik": "Temizlik Benim İşim",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:00",
-     "baslik": "Dizi",
+     "saat": "01:30",
+     "baslik": "Zuhal Topal’la Yemekteyiz",
      "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "03:30",
+     "baslik": "Gel Konuşalım",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "04:30",
+     "baslik": "Oynat Bakalım",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
