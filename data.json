@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-30",
- "guncellendi": "2026-12-30 14:42",
+ "guncellendi": "2026-12-30 22:58",
  "kanallar": [
   {
    "id": "kanald",
@@ -12,6 +12,12 @@
     {
      "saat": "20:00",
      "baslik": "Karakuyu",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "20:00",
+     "baslik": "Beyaz'la Joker",
      "durum": null,
      "bolum": null
     }
@@ -53,7 +59,7 @@
     {
      "saat": "14:00",
      "baslik": "Altı Üstü İstanbul",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -83,7 +89,7 @@
     {
      "saat": "22:30",
      "baslik": "Pilav Üstü Aşk / Yerli Sinema",
-     "durum": "tahmin",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -133,7 +139,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -152,13 +158,13 @@
     {
      "saat": "20:00",
      "baslik": "Yerli Film",
-     "durum": "tahmin",
+     "durum": null,
      "bolum": null
     },
     {
      "saat": "22:30",
-     "baslik": "Yerli Film",
-     "durum": "tekrar",
+     "baslik": "Yayında",
+     "durum": null,
      "bolum": null
     },
     {
