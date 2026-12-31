@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-31",
- "guncellendi": "2026-12-31 15:04",
+ "guncellendi": "2026-12-31 23:18",
  "kanallar": [
   {
    "id": "kanald",
@@ -65,7 +65,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -83,7 +83,7 @@
     {
      "saat": "20:00",
      "baslik": "Var Mısın Yok Musun - Yılbaşı Özel",
-     "durum": "tahmin",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -133,7 +133,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -157,8 +157,8 @@
     },
     {
      "saat": "21:30",
-     "baslik": "Eğlence",
-     "durum": "tekrar",
+     "baslik": "Yayında",
+     "durum": null,
      "bolum": null
     },
     {
@@ -407,7 +407,7 @@
     {
      "saat": "20:00",
      "baslik": "O Ses Türkiye",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
