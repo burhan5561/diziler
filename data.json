@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-30",
- "guncellendi": "2026-12-30 22:58",
+ "tarih": "2026-12-31",
+ "guncellendi": "2026-12-31 15:04",
  "kanallar": [
   {
    "id": "kanald",
@@ -39,6 +39,12 @@
    "hata": null,
    "program": [
     {
+     "saat": "06:00",
+     "baslik": "Hercai",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "08:00",
      "baslik": "Kahvaltı Haberleri",
      "durum": null,
@@ -58,8 +64,8 @@
     },
     {
      "saat": "14:00",
-     "baslik": "Altı Üstü İstanbul",
-     "durum": null,
+     "baslik": "Güneşin Doğduğu Yer",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -76,8 +82,8 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Hababam Sınıfı Merhaba / Yerli Sinema",
-     "durum": null,
+     "baslik": "Var Mısın Yok Musun - Yılbaşı Özel",
+     "durum": "tahmin",
      "bolum": null
     },
     {
@@ -87,26 +93,14 @@
      "bolum": null
     },
     {
-     "saat": "22:30",
-     "baslik": "Pilav Üstü Aşk / Yerli Sinema",
-     "durum": "canli",
-     "bolum": null
-    },
-    {
-     "saat": "00:30",
-     "baslik": "Pilav Üstü Aşk / Yerli Sinema",
+     "saat": "00:50",
+     "baslik": "Var Mısın Yok Musun - Yılbaşı Özel",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:30",
-     "baslik": "Bir Gece Masalı",
-     "durum": null,
-     "bolum": null
-    },
-    {
      "saat": "05:00",
-     "baslik": "Hercai",
+     "baslik": "Bir Gece Masalı",
      "durum": null,
      "bolum": null
     }
@@ -139,7 +133,7 @@
     },
     {
      "saat": "13:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -157,19 +151,19 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Yerli Film",
-     "durum": null,
+     "baslik": "Eğlence",
+     "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "22:30",
-     "baslik": "Yayında",
-     "durum": null,
+     "saat": "21:30",
+     "baslik": "Eğlence",
+     "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "00:30",
-     "baslik": "Yerli Dizi",
+     "saat": "00:15",
+     "baslik": "Eğlence",
      "durum": "tekrar",
      "bolum": null
     },
@@ -180,7 +174,7 @@
      "bolum": null
     },
     {
-     "saat": "05:00",
+     "saat": "04:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -276,44 +270,44 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:45",
-     "baslik": "Yeşil Deniz",
+     "saat": "06:35",
+     "baslik": "Teşkilat",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "09:15",
-     "baslik": "Ördeklerin Göçü | Yabancı Sinema",
+     "saat": "08:40",
+     "baslik": "Kod Adı Kırlangıç",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "10:45",
-     "baslik": "Alişan İle Hayata Gülümse",
+     "saat": "10:00",
+     "baslik": "Hayallerinin Peşinde",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "13:00",
-     "baslik": "Seksenler",
+     "saat": "11:20",
+     "baslik": "Rafadan Tayfa: Kapadokya | Türk Sineması",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "14:05",
-     "baslik": "Bana Masal Anlatma | Türk Sineması",
+     "saat": "12:45",
+     "baslik": "Evlilik Güzeldir",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "15:55",
-     "baslik": "Vizontele | Türk Sineması",
+     "saat": "15:15",
+     "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "17:45",
-     "baslik": "Lingo Türkiye",
+     "saat": "17:55",
+     "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
      "durum": null,
      "bolum": null
     },
@@ -324,45 +318,45 @@
      "bolum": null
     },
     {
-     "saat": "19:55",
-     "baslik": "İddiaların Aksine",
-     "durum": null,
-     "bolum": null
-    },
-    {
      "saat": "20:00",
-     "baslik": "Taşacak Bu Deniz",
+     "baslik": "Gönül Dağı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "00:15",
+     "saat": "23:40",
+     "baslik": "Pelin Çift İle Gündem Ötesi",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "00:55",
+     "baslik": "Pelin Çift İle Gündem Ötesi Artı",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "01:10",
      "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "02:15",
-     "baslik": "Bana Masal Anlatma | Türk Sineması",
+     "saat": "03:40",
+     "baslik": "Teşkilat",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:55",
-     "baslik": "Vizontele | Türk Sineması",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "05:23",
+     "saat": "05:33",
      "baslik": "İstiklal Marşı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:25",
-     "baslik": "Leyla İle Mecnun",
-     "durum": "tekrar",
+     "saat": "05:35",
+     "baslik": "Seksenler",
+     "durum": null,
      "bolum": null
     }
    ]
@@ -412,8 +406,8 @@
     },
     {
      "saat": "20:00",
-     "baslik": "MasterChef Türkiye / Yeni Bölüm",
-     "durum": "yeni",
+     "baslik": "O Ses Türkiye",
+     "durum": null,
      "bolum": null
     },
     {
