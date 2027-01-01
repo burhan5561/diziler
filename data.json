@@ -1,6 +1,6 @@
 {
  "tarih": "2027-01-01",
- "guncellendi": "2027-01-01 15:28",
+ "guncellendi": "2027-01-01 23:36",
  "kanallar": [
   {
    "id": "kanald",
@@ -71,7 +71,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -95,7 +95,7 @@
     {
      "saat": "22:30",
      "baslik": "Hamal",
-     "durum": "tekrar",
+     "durum": "canli",
      "bolum": 1
     },
     {
@@ -139,7 +139,7 @@
     },
     {
      "saat": "13:00",
-     "baslik": "Yayında",
+     "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
@@ -169,7 +169,7 @@
     },
     {
      "saat": "22:15",
-     "baslik": "Yerli Dizi",
+     "baslik": "Yayında",
      "durum": "tekrar",
      "bolum": null
     },
@@ -401,7 +401,7 @@
     {
      "saat": "10:00",
      "baslik": "Survivor 2027 Seçmeler",
-     "durum": "canli",
+     "durum": "yeni",
      "bolum": null
     },
     {
@@ -420,6 +420,12 @@
      "saat": "20:00",
      "baslik": "O Ses Türkiye",
      "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "22:45",
+     "baslik": "Survivor Panorama",
+     "durum": "canli",
      "bolum": null
     },
     {
