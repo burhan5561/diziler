@@ -1,6 +1,6 @@
 {
- "tarih": "2026-12-31",
- "guncellendi": "2026-12-31 23:18",
+ "tarih": "2027-01-01",
+ "guncellendi": "2027-01-01 15:28",
  "kanallar": [
   {
    "id": "kanald",
@@ -45,16 +45,22 @@
      "bolum": null
     },
     {
-     "saat": "08:00",
+     "saat": "07:00",
      "baslik": "Kahvaltı Haberleri",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "10:00",
-     "baslik": "Müge Anlı ile Tatlı Sert",
+     "saat": "08:30",
+     "baslik": "Nihat Hatipoğlu Sorularınızı Cevaplıyor",
      "durum": null,
      "bolum": null
+    },
+    {
+     "saat": "10:00",
+     "baslik": "Altı Üstü İstanbul",
+     "durum": "tekrar",
+     "bolum": 27
     },
     {
      "saat": "13:00",
@@ -65,7 +71,7 @@
     {
      "saat": "14:00",
      "baslik": "Güneşin Doğduğu Yer",
-     "durum": null,
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -82,24 +88,24 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Var Mısın Yok Musun - Yılbaşı Özel",
-     "durum": "canli",
-     "bolum": null
+     "baslik": "Hamal",
+     "durum": "tahmin",
+     "bolum": 1
     },
     {
-     "saat": "20:00",
-     "baslik": "HAMAL",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:50",
-     "baslik": "Var Mısın Yok Musun - Yılbaşı Özel",
+     "saat": "22:30",
+     "baslik": "Hamal",
      "durum": "tekrar",
-     "bolum": null
+     "bolum": 1
     },
     {
-     "saat": "05:00",
+     "saat": "01:30",
+     "baslik": "Hamal",
+     "durum": "tekrar",
+     "bolum": 1
+    },
+    {
+     "saat": "04:00",
      "baslik": "Bir Gece Masalı",
      "durum": null,
      "bolum": null
@@ -122,7 +128,7 @@
     {
      "saat": "08:30",
      "baslik": "Güncel",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
@@ -132,15 +138,21 @@
      "bolum": null
     },
     {
-     "saat": "13:15",
+     "saat": "13:00",
+     "baslik": "Yayında",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "15:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "15:00",
-     "baslik": "Güncel",
-     "durum": "canli",
+     "saat": "17:15",
+     "baslik": "Yabancı Film",
+     "durum": null,
      "bolum": null
     },
     {
@@ -151,30 +163,36 @@
     },
     {
      "saat": "20:00",
-     "baslik": "Eğlence",
+     "baslik": "Yerli Film",
      "durum": "tahmin",
      "bolum": null
     },
     {
-     "saat": "21:30",
-     "baslik": "Yayında",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:15",
-     "baslik": "Eğlence",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "03:00",
+     "saat": "22:15",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "04:30",
+     "saat": "00:30",
+     "baslik": "Yerli Film",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "02:00",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "03:45",
+     "baslik": "Yerli Dizi",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:30",
      "baslik": "Yerli Dizi",
      "durum": "tekrar",
      "bolum": null
@@ -270,44 +288,38 @@
    "hata": null,
    "program": [
     {
-     "saat": "06:35",
-     "baslik": "Teşkilat",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "08:40",
-     "baslik": "Kod Adı Kırlangıç",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "10:00",
-     "baslik": "Hayallerinin Peşinde",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "11:20",
-     "baslik": "Rafadan Tayfa: Kapadokya | Türk Sineması",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "12:45",
-     "baslik": "Evlilik Güzeldir",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "15:15",
-     "baslik": "Güneşli Günler",
-     "durum": "tekrar",
-     "bolum": null
-    },
-    {
-     "saat": "17:55",
+     "saat": "06:30",
      "baslik": "Turgay Başyayla İle Lezzetli Tavsiye",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "07:30",
+     "baslik": "Kalk Gidelim",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "10:30",
+     "baslik": "Alişan İle Hayata Gülümse",
+     "durum": null,
+     "bolum": null
+    },
+    {
+     "saat": "13:15",
+     "baslik": "Seksenler",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "14:15",
+     "baslik": "Masumlar Apartmanı",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "17:30",
+     "baslik": "Lingo Türkiye",
      "durum": null,
      "bolum": null
     },
@@ -318,45 +330,45 @@
      "bolum": null
     },
     {
+     "saat": "19:55",
+     "baslik": "İddiaların Aksine",
+     "durum": null,
+     "bolum": null
+    },
+    {
      "saat": "20:00",
-     "baslik": "Gönül Dağı",
+     "baslik": "Mehmed: Fetihler Sultanı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "23:40",
-     "baslik": "Pelin Çift İle Gündem Ötesi",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "00:55",
-     "baslik": "Pelin Çift İle Gündem Ötesi Artı",
-     "durum": null,
-     "bolum": null
-    },
-    {
-     "saat": "01:10",
+     "saat": "00:15",
      "baslik": "Güneşli Günler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "03:40",
-     "baslik": "Teşkilat",
+     "saat": "02:20",
+     "baslik": "Seksenler",
      "durum": "tekrar",
      "bolum": null
     },
     {
-     "saat": "05:33",
+     "saat": "03:15",
+     "baslik": "Masumlar Apartmanı",
+     "durum": "tekrar",
+     "bolum": null
+    },
+    {
+     "saat": "05:43",
      "baslik": "İstiklal Marşı",
      "durum": null,
      "bolum": null
     },
     {
-     "saat": "05:35",
-     "baslik": "Seksenler",
-     "durum": null,
+     "saat": "05:45",
+     "baslik": "Hayallerinin Peşinde",
+     "durum": "tekrar",
      "bolum": null
     }
    ]
@@ -387,9 +399,9 @@
      "bolum": null
     },
     {
-     "saat": "09:00",
-     "baslik": "Gel Konuşalım / Canlı",
-     "durum": "yeni",
+     "saat": "10:00",
+     "baslik": "Survivor 2027 Seçmeler",
+     "durum": "canli",
      "bolum": null
     },
     {
@@ -407,7 +419,7 @@
     {
      "saat": "20:00",
      "baslik": "O Ses Türkiye",
-     "durum": "canli",
+     "durum": null,
      "bolum": null
     },
     {
